@@ -1,10 +1,16 @@
 function naourgente() {
+    
     var novanota = document.createElement("li")
     novanota.classList.add("nota")
     novanota.innerText = document.getElementById("nota").value
 
     var div = document.getElementById("divnaourgente")
     div.appendChild(novanota)
+    document.getElementById("nota").value = ""
+
+    
+
+
     
 }
 
@@ -17,6 +23,7 @@ function urgente() {
 
     var div = document.getElementById("divurgente")
     div.appendChild(novanota)
+    document.getElementById("nota").value = ""
     
 }
 
